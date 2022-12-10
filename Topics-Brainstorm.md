@@ -7,7 +7,7 @@
 
 ## Giving and Getting Data
  - NetCDF and Zarr
- - Chunks, rechunk, and kerchunk
+ - Chunks, rechunks, and kerchunks
  - Pangeo-forge
  - Xpublish
  - Intake
@@ -22,10 +22,13 @@
  - Filtering and spectral methods
  - Reprojecting data
  - Gridding irregularly spaced data
+ - Seismic or acoustic data processing, spectrograms
+ - Large-scale image processing
+ - Machine learning
 
 
 ## Other
- - Dask and Delayed
+ - Dask and delayed functions
 
 
 
