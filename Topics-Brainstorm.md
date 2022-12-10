@@ -11,13 +11,14 @@
 
 ## Giving and Getting Data
  - NetCDF and Zarr
+ - fsspec
  - Chunks, rechunks, and kerchunks
  - STAC catalogs
  - EDR API
  - ERDDAP/erdappy
- - Pangeo-forge
  - Xpublish
  - Intake
+ - Pangeo-forge
 
 
 ## Visualization and Interactivity
