@@ -1,8 +1,10 @@
 ## Advanced Fundamentals
  - Advanced Git
- - Time, datetime, and Pandas time/date functionality
+ - Python time and datetime modules
+ - Pandas time/date functionality, DatetimeIndex and TimedeltaIndex 
  - Pandas multiindexing
- - Xarray wrangling (dims and coords)
+ - Xarray wrangling (dims and coords and vars and more)
+ - Dask and delayed functions
 
 
 ## Giving and Getting Data
@@ -15,7 +17,7 @@
 
 ## Visualization and Interactivity
  - Hvplot, widgets and Panel
- - Datashader
+ - Holoviews and Datashader
 
 
 ## Science
@@ -25,10 +27,3 @@
  - Seismic or acoustic data processing, spectrograms
  - Large-scale image processing
  - Machine learning
-
-
-## Other
- - Dask and delayed functions
-
-
-
