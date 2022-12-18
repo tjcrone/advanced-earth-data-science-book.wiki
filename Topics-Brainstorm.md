@@ -18,6 +18,7 @@
  - ERDDAP/erdappy
  - Xpublish
  - Intake
+ - Xarray-Beam
  - Pangeo-forge
 
 
@@ -26,7 +27,7 @@
  - Holoviews and Datashader
 
 
-## Science
+## Science!
  - Filtering and spectral methods
  - Reprojecting data
  - Conservative partitioning (https://nbviewer.org/gist/rsignell-usgs/b02042191c94b9882af771f13d95693f)
