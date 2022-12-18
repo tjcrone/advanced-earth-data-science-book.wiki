@@ -22,6 +22,15 @@
  - Pangeo-forge
 
 
+## Cloudiness
+ - Cloud object storage
+ - VMs
+ - Docker images
+ - Z2JH
+ - Google Cloud Functions/AWS Lambda Functions/Serverless
+ - K8s, K9s (this is probably a bad idea)
+
+
 ## Visualization and Interactivity
  - Hvplot, widgets and Panel
  - Holoviews and Datashader
