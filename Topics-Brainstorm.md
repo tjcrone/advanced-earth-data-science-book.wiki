@@ -9,7 +9,7 @@
  - Scipy signal processing, interpolation, other modules
 
 
-## Giving and Getting Data
+## Reading, Writing, and Searching for Data
  - NetCDF and Zarr
  - fsspec
  - Chunks, rechunks, and kerchunks
@@ -39,7 +39,7 @@
 ## Science!
  - Filtering and spectral methods
  - Reprojecting data
- - Conservative partitioning (https://nbviewer.org/gist/rsignell-usgs/b02042191c94b9882af771f13d95693f)
+ - Conservative regridding (https://nbviewer.org/gist/rsignell-usgs/b02042191c94b9882af771f13d95693f)
  - Gridding irregularly spaced data
  - Seismic or acoustic data processing, spectrograms
  - Large-scale image processing
